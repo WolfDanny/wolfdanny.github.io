@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-\[//\]: \<> [Download a pdf version here](http://wolfdanny.github.io/files/CV-pdf.pdf)
+[Download a pdf version here](http://wolfdanny.github.io/files/CV.pdf)
 
 # Education
 
