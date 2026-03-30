@@ -8,4 +8,4 @@ date: 2024-01-29
 location: London, UK
 ---
 
-Introductory lecture on Mathematical modelling in Immunology for the Immunology MSc programme at Imperial College London from 2023 to 2026.
+Giving the introductory lecture on Mathematical modelling in Immunology for the Immunology MSc programme at Imperial College London from 2023 to 2026.
