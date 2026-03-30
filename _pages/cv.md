@@ -11,9 +11,13 @@ redirect_from:
 
 [Download a pdf version here](http://wolfdanny.github.io/files/CV.pdf)
 
+# Work
+
+- Research Associate, Imperial College London, 2023 - Present
+
 # Education
 
-- PhD in Applied Mathematics, University of Leeds, 2022 (expected)
+- PhD in Applied Mathematics, University of Leeds, 2023
 - BSc in Mathematics, Pontificia Universidad Javeriana, 2018
 
 # Experience
