@@ -15,7 +15,7 @@ ______________________________________________________________________
 
 # Current work
 
-I am currently a research associate at the mathematical and theoretical immunology group in the Department of Infectious Disease led by Becca Asquith at Imperial College London. My current research is focussed on deterministic data driven models to understand the dynamics of specific understudied cell populations, in particular γδ T cells.
+I am currently a research associate at the Mathematical and Theoretical Immunology group in the Department of Infectious Disease led by [Becca Asquith](https://profiles.imperial.ac.uk/b.asquith) at Imperial College London. My current research is focussed on deterministic data driven models to understand the dynamics of specific understudied immune cell populations, in particular γδ T cells.
 
 The main aim of my research is to model celullar proliferation dynamics, both on a single-cell level and a cell-population level, in order to provide estimates of per-cell proliferation rates.
 
