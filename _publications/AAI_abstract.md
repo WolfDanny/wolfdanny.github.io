@@ -7,7 +7,7 @@ excerpt: ''
 date: 2020-05-08
 venue: Immunology 2020, AAI annual meeting
 paperurl: https://doi.org/10.4049/jimmunol.204.supp.94.18
-citation: Daniel F Luque Duque, Carmen Molina-Paris, Grant Lythe, Martin Lopez Garcia, Paul Glyndwr Thomas, Jessica Gaevert, Stochastic modelling of the T cell repertoire with epitope affinity, <i>The Journal of Immunology</i>, Volume 204, Issue 1_Supplement, May 2020, Page 94.18,
+citation: Daniel F Luque Duque, Carmen Molina-Paris, Grant Lythe, Martin Lopez Garcia, Paul Glyndwr Thomas, and Jessica Gaevert. Stochastic modelling of the T cell repertoire with epitope affinity. <i>The Journal of Immunology</i>, volume 204, Supplement, pages 94.18–94.18, 05 2020.
 ---
 
 # Abstract
