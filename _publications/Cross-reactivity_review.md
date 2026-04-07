@@ -7,7 +7,7 @@ excerpt: ''
 date: 2021-09-07
 venue: Viruses
 paperurl: https://doi.org/10.3390/v13091786
-citation: 'Gaevert, J. A., Luque Duque, D., Lythe, G., Molina-París, C., & Thomas, P. G. (2021). Quantifying T Cell Cross-Reactivity: Influenza and Coronaviruses. <i>Viruses</i>, 13(9), 1786.'
+citation: 'Jessica Ann Gaevert, Daniel Luque Duque, Grant Lythe, Carmen Molina-París, and Paul Glyndwr Thomas. Quantifying T Cell Cross-Reactivity: Influenza and Coronaviruses. <i>Viruses</i>, volume 13, page 1786. Multidisciplinary Digital Publishing Institute, 2021.'
 ---
 
 # Abstract

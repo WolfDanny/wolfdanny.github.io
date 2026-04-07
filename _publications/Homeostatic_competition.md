@@ -7,7 +7,7 @@ excerpt: ''
 date: 2023-12-11
 venue: Scientific Reports
 paperurl: https://doi.org/10.1038/s41598-023-46637-4
-citation: Luque Duque, D., Gaevert, J.A., Thomas, P.G. <i>et al.</i> Multi-variate model of T cell clonotype competition and homeostasis. <i>Sci Rep</i> 13, 21995 (2023)
+citation: Daniel Luque Duque, Jessica A Gaevert, Paul G Thomas, Martín López-García, Grant Lythe, and Carmen Molina-París. Multi-variate model of T cell clonotype competition and homeostasis. <i>Scientific Reports</i>, volume 13, page 21995. Nature Publishing Group UK London, 2023.
 ---
 
 # Abstract
