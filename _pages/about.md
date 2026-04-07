@@ -11,13 +11,19 @@ Hi, I'm Danny.
 
 I am an applied mathematician intersted in applications of maths to biology an immunology. My background is in pure maths, specifically abstract algebra and algebraic geometry, and my current work is based on deterministic and stochastic modelling of biological systems, using both mathematical and computational tools.
 
+______________________________________________________________________
+
 # Current work
 
 I am currently a research associate at the mathematical and theoretical immunology group in the Department of Infectious Disease led by Becca Asquith at Imperial College London. My current research is focussed on deterministic data driven models to understand the dynamics of specific understudied cell populations, in particular γδ T cells.
 
 The main aim of my research is to model celullar proliferation dynamics, both on a single-cell level and a cell-population level, in order to provide estimates of per-cell proliferation rates.
 
+______________________________________________________________________
+
 # PhD project
+
+> You can find my PhD thesis [here](https://etheses.whiterose.ac.uk/id/eprint/32870/)
 
 I completed my PhD in Applied Mathematics, specifically Mathematical Immunology, at the University of Leeds. I was part of the [mathematical biology and medicine group](http://www1.maths.leeds.ac.uk/school/research/mathbiomed/) and here is a short description of my project:
 
