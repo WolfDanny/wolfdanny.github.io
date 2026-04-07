@@ -7,7 +7,7 @@ excerpt: ''
 date: 2022-01-12
 venue: Cell Host & Microbe
 paperurl: https://doi.org/10.1016/j.chom.2021.12.005
-citation: Chun-Yang Lin, Joshua Wolf, David C Brice, Yilun Sun, Macauley Locke, Sean Cherry, Ashley H Castellaw, Marie Wehenkel, Jeremy Chase Crawford, Veronika I Zarnitsyna, Daniel Duque, Kim J. Allison, et al. Pre-existing humoral immunity to human common cold coronaviruses negatively impacts the protective SARS-CoV-2 antibody response. <i>Cell Host & Microbe</i>, volume 30, pages 83–96.e4. Elsevier, 2022.
+citation: Chun-Yang Lin, Joshua Wolf, David C Brice, Yilun Sun, Macauley Locke, Sean Cherry, Ashley H Castellaw, Marie Wehenkel, Jeremy Chase Crawford, Veronika I Zarnitsyna, Daniel Duque, Kim J. Allison, <i>et al</i>. Pre-existing humoral immunity to human common cold coronaviruses negatively impacts the protective SARS-CoV-2 antibody response. <i>Cell Host & Microbe</i>, volume 30, pages 83–96.e4. Elsevier, 2022.
 ---
 
 # Abstract
