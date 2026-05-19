@@ -13,7 +13,7 @@ redirect_from:
 
 # Work
 
-- Research Associate, Imperial College London, 2023 - Present
+- Research Associate, Imperial College London, 2023 - 2026
 
 # Education
 
