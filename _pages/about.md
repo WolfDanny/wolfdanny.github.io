@@ -13,11 +13,11 @@ I am an applied mathematician intersted in applications of maths to biology an i
 
 ______________________________________________________________________
 
-# Current work
+# Previous work
 
-I am currently a research associate at the Mathematical and Theoretical Immunology group in the Department of Infectious Disease led by [Becca Asquith](https://profiles.imperial.ac.uk/b.asquith) at Imperial College London. My current research is focussed on deterministic data driven models to understand the dynamics of specific understudied immune cell populations, in particular γδ T cells.
+From 2023 to 2026 I was a research associate at the Mathematical and Theoretical Immunology group in the Department of Infectious Disease led by [Becca Asquith](https://profiles.imperial.ac.uk/b.asquith) at Imperial College London. This research focussed on deterministic data driven models to understand the dynamics of specific understudied immune cell populations, in particular γδ T cells.
 
-The main aim of my research is to model celullar proliferation dynamics, both on a single-cell level and a cell-population level, in order to provide estimates of per-cell proliferation rates.
+The main aim of my research at this position was to model celullar proliferation dynamics, both on a single-cell level and a cell-population level, in order to provide estimates of per-cell proliferation rates.
 
 ______________________________________________________________________
 
