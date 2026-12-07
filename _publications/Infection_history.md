@@ -7,7 +7,7 @@ excerpt: ''
 date: 2026-11-24
 venue: Cell Reports
 paperurl: https://doi.org/10.1016/j.celrep.2026.118182
-citation: Jessica A Gaevert, Koshlan Mayer-Blackwell, Mikhail V Pogorelyy, Stefan A Schattgen, Allison M Kirk, Susu Duan, Lee-Ann Van de Velde, Aisha Hegab Souquette, Walid Awad, Deryn G St James, Luque Duque, Daniel, et al. Infection history and TCR sequence features shape the breadth of TCR cross-reactivity. <i>Cell Reports</i>, volume 45. Elsevier, 2026.
+citation: Jessica A Gaevert, Koshlan Mayer-Blackwell, Mikhail V Pogorelyy, Stefan A Schattgen, Allison M Kirk, Susu Duan, Lee-Ann Van de Velde, Aisha Hegab Souquette, Walid Awad, Deryn G St James, <b>Luque Duque, Daniel</b>, et al. Infection history and TCR sequence features shape the breadth of TCR cross-reactivity. <i>Cell Reports</i>, volume 45. Elsevier, 2026.
 ---
 
 # Abstract
