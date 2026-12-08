@@ -25,7 +25,7 @@ ______________________________________________________________________
 
 > You can find my PhD thesis [here](https://etheses.whiterose.ac.uk/id/eprint/32870/)
 
-I completed my PhD in Applied Mathematics, specifically Mathematical Immunology, at the University of Leeds. I was part of the [mathematical biology and medicine group](http://www1.maths.leeds.ac.uk/school/research/mathbiomed/) and here is a short description of my project:
+I completed my PhD in Applied Mathematics, specifically Mathematical Immunology, at the University of Leeds. I was part of the [mathematical biology and medicine group](https://eps.leeds.ac.uk/maths-applied-mathematics/doc/mathematical-biology-medicine) and here is a short description of my project:
 
 A T cell receptor can recognise a set of peptides presented by MHC, these can be foreign which cause an immune response, or the can be produced by the body itself which provide T cells with survival stimulus and cause them to divide. When considering several clonotype these sets of peptides can overlap, this is called cross-reactivity and it can be seen in the form of one infection causing immunity to more than one pathogen.
 
